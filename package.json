@@ -2,7 +2,7 @@
   "name": "ecommerce-ui",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://vmaingade21.github.io/ecommerce-ui",
+  "homepage": "https://vmaingade21-source.github.io/ecommerce-ui",
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
